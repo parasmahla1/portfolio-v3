@@ -11,7 +11,7 @@ export const Header = () => {
       initial={{ opacity: 0, y: -8 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.45 }}
-      className="fixed z-30 w-full bg-primary/90 px-6 backdrop-blur-md sm:px-4"
+      className="fixed z-30 w-full bg-primary px-6 sm:px-4"
     >
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between border-b">
         <Logo />
