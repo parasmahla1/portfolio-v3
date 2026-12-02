@@ -10,7 +10,7 @@ export const ResumeBtn = () => {
       href={resumeLink}
       target="_blank"
       rel="noopener noreferrer"
-      className="group flex min-h-12 items-center gap-3 border border-text/35 px-4 py-3 text-sm font-semibold transition hover:border-target hover:text-target"
+      className="group flex min-h-12 items-center gap-3 rounded-md border border-text/35 px-4 py-3 text-sm font-semibold transition duration-200 hover:border-target hover:text-target"
     >
       <FileText size={17} />
       Resume

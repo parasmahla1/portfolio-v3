@@ -11,11 +11,11 @@ export const Header = () => {
       initial={{ opacity: 0, y: -8 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.45 }}
-      className="fixed z-30 w-full bg-primary px-6 sm:px-4"
+      className="fixed z-30 w-full border-b bg-primary px-6 sm:px-4"
     >
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between border-b">
         <Logo />
-        <div className="flex items-center gap-8 sm:hidden">
+        <div className="flex items-center gap-7 sm:hidden">
           <NavBar />
           <ThemeSwitcher />
         </div>

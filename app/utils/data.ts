@@ -21,8 +21,7 @@ export const navigationLinks = [
       repo: 'https://github.com/parasmahla1/graphic-lab',
       url: 'https://graphic-lab.vercel.app/',
       images: ['/graphiclab-1.png', '/graphiclab-2.png'],
-      description:
-        'Graphic Lab helps you to create visually appealing designs on a collabortive canvas.',
+      description: 'A collaborative canvas for creating visual ideas together.',
       tags: ['nextJS','react', 'typescript', 'shadcn', 'convex', 'clerk', 'tailwindcss', 'liveblocks']
     },
     {
@@ -30,8 +29,7 @@ export const navigationLinks = [
       repo: 'https://github.com/parasmahla1/flow-engine',
       url: 'https://flow-engine-client.vercel.app/',
       images: ['/flow-engine-1.png', '/flow-engine-2.png'],
-      description:
-        'FlowEngine is a real-time data pipeline visualizer. It lets a user build a Directed Acyclic Graph (DAG) of source, transformer, and sink nodes on a React Flow canvas, execute the graph through a Fastify backend, and watch data chunks move through the pipeline over Socket.io.',
+      description: 'Build and run real-time data pipelines on a visual canvas.',
       tags: ['react', 'typescript', 'Next.js', 'PostgreSQL', 'Redis', 'Socket.io']
     },
     {
@@ -39,8 +37,7 @@ export const navigationLinks = [
       repo: 'https://github.com/parasmahla1/Finance-Tracker',
       url: 'https://finance-tracker-vwuc.vercel.app/',
       images: ['/wealth-flow-1.png', '/wealth-flow-2.png'],
-      description:
-        'Wealth Flow is a modern financial management platform for tracking expenses and budgets',
+      description: 'Track spending and budgets in one place.',
       tags: ['nextJS','react', 'javascript', 'shadcn', 'postgresql', 'clerk', 'tailwindcss', 'gemini']
     },
     {
@@ -48,8 +45,7 @@ export const navigationLinks = [
       repo: 'https://github.com/parasmahla1/url-shortener',
       url: 'https://url-shortener-ten-kappa.vercel.app/',
       images: ['/url-shortener-1.png', '/url-shortener-2.png'],
-      description:
-        'A simple URL shortener application built using Next.js and MongoDB.',
+      description: 'Create and manage short links with clear analytics.',
       tags: ['react', 'typescript', 'Next.js', 'tailwindcss', 'MongoDB', 'DaisyUI']
     },
     {
@@ -57,8 +53,7 @@ export const navigationLinks = [
       repo: 'https://github.com/parasmahla1/chat-app',
       url: 'https://chat-app-4dxw.onrender.com',
       images: ['/chat-app.png'],
-      description:
-        'Chat App is a real-time chat application where you can chat with your friends.',
+      description: 'A real-time chat app for direct conversations.',
       tags: ['react', 'javascript', 'socket.io', 'tailwindcss', 'MongoDB', 'DaisyUI']
     },
 

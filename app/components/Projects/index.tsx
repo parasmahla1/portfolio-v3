@@ -23,12 +23,12 @@ export const Projects = () => {
   return (
     <section id="projects" className="mx-auto max-w-6xl scroll-mt-28 py-28 sm:py-20">
       <header className="grid grid-cols-12 items-end gap-6 border-t pt-4 sm:grid-cols-1">
-        <div className="col-span-3 mono-label text-target sm:col-span-1">03 / selected releases</div>
-        <div className="col-span-7 md:col-span-6 sm:col-span-1">
-          <h2 className="display-type text-[clamp(3.8rem,8.5vw,7.5rem)]">LOOK<br />CLOSER.</h2>
+        <div className="col-span-3 mono-label text-target sm:col-span-1">03 / PROJECTS</div>
+        <div className="col-span-6 md:col-span-6 sm:col-span-1">
+          <h2 className="display-type text-[clamp(3.5rem,8vw,7rem)]">SELECTED<br />WORK.</h2>
         </div>
-        <p className="col-span-2 pb-1 text-sm leading-relaxed opacity-60 md:col-span-3 sm:col-span-1 sm:max-w-md">
-          Every build has more than one view. Switch the active screen to inspect each product from another angle.
+        <p className="col-span-3 pb-1 text-sm leading-relaxed opacity-60 md:col-span-3 sm:col-span-1 sm:max-w-md">
+          A few things I&apos;ve made.
         </p>
       </header>
 
@@ -54,7 +54,7 @@ export const Projects = () => {
           className="group mt-20 flex w-full items-center justify-between border-y py-4 text-left transition-colors hover:text-target"
           aria-expanded={showAll}
         >
-          <span className="mono-label">{showAll ? 'Fold the archive' : 'Unfold one more release'}</span>
+          <span className="mono-label">{showAll ? 'Show fewer projects' : 'Show all projects'}</span>
           {showAll ? <ArrowUp size={18} /> : <ArrowDown size={18} className="transition-transform group-hover:translate-y-1" />}
         </button>
       )}

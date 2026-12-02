@@ -6,7 +6,7 @@ import { SectionContainer } from './SectionContainer'
 
 export const Contact = () => {
   return (
-    <SectionContainer id="contact" eyebrow="05 / start a conversation" title="Have a good problem?">
+    <SectionContainer id="contact" eyebrow="05 / CONTACT" title="Let&apos;s talk.">
       <MotionDiv
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -15,11 +15,8 @@ export const Contact = () => {
         className="grid grid-cols-[1fr_auto] items-end gap-10 bg-target p-8 text-textLight md:grid-cols-1 md:items-start sm:p-6"
       >
         <div>
-          <p className="max-w-2xl text-4xl font-semibold leading-tight sm:text-3xl">
-            Let&apos;s make something useful, memorable, and a little bit unexpected.
-          </p>
-          <p className="mt-5 max-w-xl text-lg opacity-80">
-            I&apos;m open to ambitious products, thoughtful collaborations, and conversations about the web.
+          <p className="max-w-2xl text-2xl font-semibold leading-tight sm:text-xl">
+            Have a project in mind?
           </p>
         </div>
         <div className="[&>button]:border-textLight [&>button]:text-textLight [&>button]:hover:border-textLight [&>button]:hover:bg-textLight [&>button]:hover:text-black">

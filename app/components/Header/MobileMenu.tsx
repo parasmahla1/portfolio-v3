@@ -50,7 +50,7 @@ export const MobileMenu = () => {
             <NavBar onNavigate={() => setOpen(false)} />
           </div>
           <div className="flex w-full items-center justify-between border-t pt-5">
-            <span className="mono-label opacity-60">Paras Mahla · 2026</span>
+            <span className="mono-label opacity-60">Theme</span>
             <ThemeSwitcher />
           </div>
         </div>

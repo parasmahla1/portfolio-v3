@@ -19,10 +19,10 @@ export const EmailBtn = () => {
       type="button"
       onClick={handleCopyEmail}
       aria-label={copied ? 'Email copied to clipboard' : 'Copy email address'}
-      className="group flex min-h-12 items-center gap-3 border border-text px-4 py-3 text-left text-sm font-semibold transition hover:border-target hover:bg-target hover:text-textLight"
+      className="group flex min-h-12 items-center gap-3 rounded-md border border-text px-4 py-3 text-left text-sm font-semibold transition duration-200 hover:border-target hover:bg-target hover:text-textLight"
     >
       {copied ? <Check size={17} /> : <Mail size={17} />}
-      <span>{copied ? 'Copied to clipboard' : email}</span>
+      <span>{copied ? 'Email copied' : 'Copy email'}</span>
       {!copied && <Copy size={15} className="opacity-50 transition-transform group-hover:translate-x-0.5" />}
     </button>
   )

@@ -18,7 +18,7 @@ export const Footer = () => {
       <div className="mx-auto flex max-w-6xl items-center justify-between border-t py-7 sm:flex-col sm:items-start sm:gap-6">
         <div>
           <div className="font-bold">Paras<span className="text-target">.</span></div>
-          <div className="mono-label mt-2 opacity-55">© 2026 / built with intent</div>
+          <div className="mono-label mt-2 opacity-55">© 2026</div>
         </div>
         <div className="flex items-center gap-5">
           {socialData.map((social) => (

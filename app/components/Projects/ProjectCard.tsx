@@ -45,11 +45,10 @@ export const ProjectCard = ({ projectData, featured = false, index }: Props) => 
               />
             </motion.div>
           </AnimatePresence>
-          <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
           <div className="absolute left-4 top-4 flex items-center gap-2 text-white">
             <span className="mono-label bg-black/60 px-2 py-1">0{index + 1}</span>
             <span className="mono-label bg-black/60 px-2 py-1">
-              {hasCompanionScreen ? 'screen 0' + (activeScreen + 1) : 'single view'}
+              {hasCompanionScreen ? 'VIEW 0' + (activeScreen + 1) : 'PROJECT'}
             </span>
           </div>
           <div className="absolute bottom-4 left-4 flex gap-2 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100 sm:opacity-100">
@@ -80,13 +79,13 @@ export const ProjectCard = ({ projectData, featured = false, index }: Props) => 
           <button
             type="button"
             onClick={toggleScreen}
-            className="absolute bottom-0 right-4 w-[43%] overflow-hidden border-4 border-primary bg-secondary text-left shadow-[10px_10px_0_rgb(var(--color-text)/.14)] transition-transform duration-300 hover:-translate-y-2 focus-visible:-translate-y-2 sm:right-3 sm:w-[48%]"
+            className="absolute bottom-0 right-4 w-[43%] overflow-hidden border-4 border-primary bg-secondary text-left transition-transform duration-300 hover:-translate-y-1 focus-visible:-translate-y-1 sm:right-3 sm:w-[48%]"
             aria-label={'Show screen ' + (activeScreen === 0 ? 2 : 1) + ' for ' + projectData.name}
           >
             <div className="relative aspect-[16/9]">
               <Image src={companionImage} alt="" fill sizes="(max-width: 670px) 48vw, 30vw" className="object-cover" />
-              <span className="absolute inset-0 grid place-items-center bg-black/25 text-white opacity-0 transition-opacity hover:opacity-100">
-                <span className="mono-label flex items-center gap-2 bg-black/70 px-2 py-1"><ArrowLeftRight size={13} /> switch view</span>
+              <span className="absolute inset-0 grid place-items-center bg-black/35 text-white opacity-0 transition-opacity hover:opacity-100">
+                <span className="mono-label flex items-center gap-2 bg-black/70 px-2 py-1"><ArrowLeftRight size={13} /> VIEW 0{activeScreen + 1}</span>
               </span>
             </div>
           </button>
@@ -95,14 +94,14 @@ export const ProjectCard = ({ projectData, featured = false, index }: Props) => 
 
       <div className="mt-2 flex items-start justify-between gap-4">
         <div>
-          <div className="mono-label text-target">{featured ? 'Lead release / 2026' : 'Release 0' + (index + 1)}</div>
+          <div className="mono-label text-target">{featured ? 'FEATURED / 0' + (index + 1) : 'PROJECT / 0' + (index + 1)}</div>
           <h3 className={featured ? 'mt-2 text-4xl font-bold tracking-tight sm:text-3xl' : 'mt-2 text-2xl font-bold tracking-tight sm:text-xl'}>{projectData.name}</h3>
           <p className="mt-2 max-w-2xl text-base leading-relaxed opacity-70">{projectData.description}</p>
         </div>
         <ArrowUpRight size={20} className="mt-5 shrink-0 text-target transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
       </div>
       <div className="mt-4 flex flex-wrap gap-x-3 gap-y-2">
-        {projectData.tags.slice(0, featured ? 7 : 5).map((tag) => (
+        {projectData.tags.slice(0, featured ? 4 : 3).map((tag) => (
           <span key={tag} className="mono-label opacity-60">{tag}</span>
         ))}
       </div>

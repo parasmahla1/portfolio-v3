@@ -13,7 +13,7 @@ export const NavBar = ({ onNavigate }: Props) => {
         {navigationLinks.map((link) => (
           <li key={link.path}>
             <Link
-              className="group mono-label relative py-2 transition-colors hover:text-target"
+              className="group mono-label relative py-2 text-text transition-colors hover:text-target"
               href={link.path}
               onClick={onNavigate}
             >

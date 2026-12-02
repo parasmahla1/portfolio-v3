@@ -15,7 +15,8 @@ const config: Config = {
         secondaryHover: 'rgb(var(--color-secondary-hover) / <alpha-value>)',
         text: 'rgb(var(--color-text) / <alpha-value>)',
         textLight: 'rgb(var(--color-text-light) / <alpha-value>)',
-        target: 'rgb(var(--color-target) / <alpha-value>)'
+        target: 'rgb(var(--color-target) / <alpha-value>)',
+        blue: 'rgb(var(--color-blue) / <alpha-value>)'
       }
     },
     screens: {

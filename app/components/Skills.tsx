@@ -3,16 +3,16 @@ import { skillsData } from '../utils/data'
 import { SectionContainer } from './SectionContainer'
 
 const groups = [
-  { label: 'Interface', names: ['React', 'Nextjs', 'TypeScript', 'JavaScript', 'Tailwindcss', 'HTML', 'CSS'] },
-  { label: 'Systems', names: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'Firebase', 'Socket.io'] },
-  { label: 'Toolkit', names: ['Git', 'GitHub', 'C', 'C++', 'Solidity', 'Hardhat'] },
+  { label: 'Frontend', names: ['React', 'Nextjs', 'TypeScript', 'JavaScript', 'Tailwindcss', 'HTML', 'CSS'] },
+  { label: 'Backend', names: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'Firebase', 'Socket.io'] },
+  { label: 'Other', names: ['Git', 'GitHub', 'C', 'C++', 'Solidity', 'Hardhat'] },
 ]
 
 export const Skills = () => {
   const availableNames = new Set(skillsData.map((skill) => skill.name))
   return (
-    <SectionContainer id="skills" eyebrow="04 / tools I reach for" title="The toolkit.">
-      <div className="grid grid-cols-3 gap-6 md:grid-cols-1">
+    <SectionContainer id="skills" eyebrow="04 / STACK" title="Tools.">
+      <div className="grid grid-cols-[1fr_1.35fr_0.8fr] gap-10 md:grid-cols-1 md:gap-8">
         {groups.map((group, groupIndex) => (
           <MotionDiv
             key={group.label}
@@ -30,9 +30,6 @@ export const Skills = () => {
             </div>
           </MotionDiv>
         ))}
-      </div>
-      <div className="mt-20 border-l-4 border-target pl-5 text-xl leading-relaxed sm:mt-14 sm:text-lg">
-        The stack changes. The standard stays: make it clear, make it resilient, make it feel inevitable.
       </div>
     </SectionContainer>
   )
